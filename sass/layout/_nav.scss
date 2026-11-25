@@ -1,0 +1,73 @@
+@use "../utilities/variables" as vars;
+@use "../utilities/mixins" as mixins;
+
+.site-navbar {
+  padding: 0.25rem 0;
+  background: vars.$color-surface;
+
+  .container-fluid {
+    align-items: flex-start;
+    padding-right: 0.5rem;
+    padding-left: 0.5rem;
+  }
+
+  .navbar-brand {
+    margin-right: 1rem;
+  }
+
+  .navbar-nav {
+    align-items: flex-start;
+    gap: 0.25rem;
+    margin-left: auto;
+  }
+
+  .navbar-collapse {
+    align-self: flex-start;
+    justify-content: flex-end;
+  }
+
+  .nav-link {
+    padding: 0.5rem 0.75rem;
+    color: vars.$color-ink;
+    border-radius: 0.5rem;
+    @include mixins.interactive-transition;
+
+    &:hover,
+    &:focus,
+    &.active {
+      color: vars.$color-link;
+      background-color: vars.$color-card;
+      @include mixins.focus-ring;
+    }
+
+    &:active {
+      color: vars.$color-link-hover;
+      background-color: vars.$color-secondary;
+    }
+  }
+
+  .navbar-toggler {
+    padding: 0.35rem 0.65rem;
+    @include mixins.interactive-transition;
+
+    &:hover,
+    &:focus {
+      border-color: vars.$color-primary;
+      box-shadow: 0 0 0 0.15rem rgba(111, 143, 123, 0.25);
+    }
+
+    &:active {
+      background-color: vars.$color-card;
+      transform: scale(0.97);
+    }
+  }
+}
+
+@media (max-width: 991.98px) {
+  .site-navbar .navbar-nav {
+    align-items: flex-end;
+    margin-left: 0;
+    padding-top: 0.5rem;
+    text-align: right;
+  }
+}

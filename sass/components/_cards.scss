@@ -1,0 +1,77 @@
+@use "../utilities/variables" as vars;
+@use "../utilities/mixins" as mixins;
+
+.product-grid {
+  display: grid;
+  grid-template-areas:
+    "pikachu"
+    "osito"
+    "floral"
+    "sonajero";
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+
+  @media (min-width: 1024px) {
+    grid-template-areas:
+      "pikachu osito"
+      "floral sonajero";
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.product-pikachu { grid-area: pikachu; }
+.product-osito { grid-area: osito; }
+.product-floral { grid-area: floral; }
+.product-sonajero { grid-area: sonajero; }
+
+.content-card {
+  min-width: 0;
+  padding: 20px;
+  background: vars.$color-card;
+  border-left: 4px solid vars.$color-primary;
+  border-radius: 0.35rem 0.8rem 0.8rem 0.35rem;
+
+  &.card {
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-left: 4px solid vars.$color-primary;
+    background: vars.$color-card;
+  }
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.25rem;
+
+    h3,
+    p {
+      margin-bottom: 0;
+    }
+  }
+
+}
+
+.product-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  margin: 0;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+.gallery-card {
+  @include mixins.interactive-transition;
+
+  &:hover,
+  &:focus-within {
+    transform: translateY(-3px);
+    box-shadow: vars.$shadow-soft;
+  }
+
+  &:active {
+    transform: scale(0.99);
+  }
+}

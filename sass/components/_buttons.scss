@@ -1,0 +1,25 @@
+@use "../utilities/variables" as vars;
+@use "../utilities/mixins" as mixins;
+
+.gallery-cta {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid vars.$color-primary;
+  border-radius: 0.45rem;
+  color: vars.$color-link;
+  text-decoration: none;
+  @include mixins.interactive-transition;
+
+  &:hover,
+  &:focus {
+    color: vars.$color-surface;
+    background: vars.$color-primary;
+    @include mixins.focus-ring;
+  }
+
+  &:active {
+    background: vars.$color-link;
+    transform: scale(0.98);
+  }
+}

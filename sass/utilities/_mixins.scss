@@ -1,0 +1,11 @@
+// Transición para estados interactivos.
+@mixin interactive-transition {
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease,
+    box-shadow 0.2s ease, outline-color 0.2s ease, transform 0.2s ease;
+}
+
+// Indicador de foco visible para teclado.
+@mixin focus-ring($offset: 2px) {
+  outline: 2px solid var(--color-primary);
+  outline-offset: $offset;
+}

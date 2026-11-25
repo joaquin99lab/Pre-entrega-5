@@ -1,0 +1,47 @@
+@use "../utilities/variables" as vars;
+
+// Reset y box model global.
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+// Colores y comportamiento general de enlaces.
+:root {
+  --color-primary: #{vars.$color-primary};
+  --color-secondary: #{vars.$color-secondary};
+  --color-accent: #{vars.$color-accent};
+  --color-ink: #{vars.$color-ink};
+  --color-muted: #{vars.$color-muted};
+  --color-background: #{vars.$color-background};
+  --color-surface: #{vars.$color-surface};
+  --color-border: #{vars.$color-border};
+  --shadow-soft: #{vars.$shadow-soft};
+}
+
+.site-body {
+  min-height: 100vh;
+  background: vars.$color-background;
+  color: vars.$color-ink;
+  font-family: vars.$font-body;
+  font-size: 1.05rem;
+  line-height: 1.7;
+
+  a {
+    color: vars.$color-link;
+    font-weight: 700;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+
+    &:hover,
+    &:focus-visible {
+      color: vars.$color-link-hover;
+    }
+  }
+}
