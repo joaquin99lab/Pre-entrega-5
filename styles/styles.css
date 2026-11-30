@@ -15,15 +15,15 @@
   --color-accent: #d5a85e;
   --color-ink: #343a34;
   --color-muted: #667067;
-  --color-background: #fbf8f2;
-  --color-surface: #fff;
+  --color-background: #f5ecdf;
+  --color-surface: #f8e9e8;
   --color-border: #e7e1d7;
   --shadow-soft: 0 12px 32px rgba(52, 58, 52, 0.08);
 }
 
 .site-body {
   min-height: 100vh;
-  background: #fbf8f2;
+  background: #f5ecdf;
   color: #343a34;
   font-family: "Nunito Sans", Arial, sans-serif;
   font-size: 1.05rem;
@@ -71,7 +71,7 @@
 
 .site-header {
   padding: 1rem clamp(1rem, 4vw, 3rem);
-  background: #fff;
+  background: #f8e9e8;
   border-bottom: 1px solid #e7e1d7;
 }
 .site-header > .page-title {
@@ -109,7 +109,7 @@
 
 .site-navbar {
   padding: 0.25rem 0;
-  background: #fff;
+  background: #f8e9e8;
 }
 .site-navbar .container-fluid {
   align-items: flex-start;
@@ -167,7 +167,7 @@
 }
 .site-main {
   width: min(100% - 2rem, 1100px);
-  margin: 2rem 1rem;
+  margin: 2rem auto;
 }
 
 .content-section {
@@ -176,7 +176,7 @@
   gap: 1.25rem;
   margin-bottom: 1.5rem;
   padding: clamp(20px, 4vw, 36px);
-  background: #fff;
+  background: #f8e9e8;
   border: 1px solid #e7e1d7;
   border-radius: 1.15rem;
   box-shadow: 0 12px 32px rgba(52, 58, 52, 0.08);
@@ -235,7 +235,7 @@
 @media (max-width: 480px) {
   .site-main {
     width: calc(100% - 1rem);
-    margin: 1rem 0.5rem;
+    margin: 1rem auto;
   }
   .content-section {
     border-radius: 0.85rem;
@@ -262,7 +262,7 @@
   transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, outline-color 0.2s ease, transform 0.2s ease;
 }
 .gallery-cta:hover, .gallery-cta:focus {
-  color: #fff;
+  color: #f8e9e8;
   background: #6f8f7b;
   outline: 2px solid var(--color-primary);
   outline-offset: 2px;
@@ -342,10 +342,27 @@
   transform: translateY(-3px);
   box-shadow: 0 12px 32px rgba(52, 58, 52, 0.08);
 }
+.gallery-card:hover .product-card-image, .gallery-card:focus-within .product-card-image {
+  animation: product-spin 0.8s ease-in-out;
+}
 .gallery-card:active {
   transform: scale(0.99);
 }
 
+@keyframes product-spin {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery-card:hover .product-card-image,
+  .gallery-card:focus-within .product-card-image {
+    animation: none;
+  }
+}
 .gallery-section {
   gap: 1.25rem;
 }

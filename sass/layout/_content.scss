@@ -2,7 +2,7 @@
 
 .site-main {
   width: min(calc(100% - 2rem), 1100px);
-  margin: 2rem 1rem;
+  margin: 2rem auto;
 }
 
 .content-section {
@@ -76,7 +76,7 @@
 @media (max-width: 480px) {
   .site-main {
     width: calc(100% - 1rem);
-    margin: 1rem 0.5rem;
+    margin: 1rem auto;
   }
 
   .content-section {
