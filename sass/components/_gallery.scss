@@ -1,0 +1,39 @@
+@use "../utilities/variables" as vars;
+@use "../utilities/mixins" as mixins;
+
+.gallery-section {
+  gap: 1.25rem;
+}
+
+.site-carousel {
+  overflow: hidden;
+  border-radius: 1rem;
+  background: vars.$color-card;
+  box-shadow: vars.$shadow-soft;
+
+  .carousel-item img {
+    display: block;
+    width: 100%;
+    height: clamp(280px, 55vw, 560px);
+    object-fit: contain;
+  }
+
+  .carousel-indicators {
+    margin: 0 15% 1rem;
+
+    button {
+      margin-right: 3px;
+      margin-left: 3px;
+      padding: 0;
+    }
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    @include mixins.interactive-transition;
+
+    &:hover { opacity: 0.72; }
+    &:focus { @include mixins.focus-ring(-4px); }
+    &:active { transform: scale(0.96); }
+  }
+}

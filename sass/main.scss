@@ -1,0 +1,10 @@
+// Punto de entrada: importa los partials en el orden de uso.
+@use "base/base";
+@use "base/tipografia";
+@use "layout/header";
+@use "layout/nav";
+@use "layout/content";
+@use "components/buttons";
+@use "components/cards";
+@use "components/gallery";
+@use "layout/footer";

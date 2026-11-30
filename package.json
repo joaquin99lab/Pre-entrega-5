@@ -1,0 +1,12 @@
+{
+  "name": "loop-and-lina-crochet",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "sass:build": "sass sass/main.scss styles/styles.css --style=expanded --source-map",
+    "sass:watch": "sass --watch sass/main.scss:styles/styles.css --style=expanded --source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}

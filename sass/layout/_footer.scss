@@ -1,0 +1,20 @@
+@use "../utilities/variables" as vars;
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  margin-top: 3rem;
+  padding: 20px clamp(1rem, 4vw, 3rem);
+  background: vars.$color-footer;
+  color: vars.$color-muted;
+}
+
+.rrss {
+  width: 20px;
+  height: 20px;
+  margin-right: 0.35rem;
+  object-fit: contain;
+  vertical-align: middle;
+}

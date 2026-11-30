@@ -1,0 +1,32 @@
+@use "../utilities/variables" as vars;
+
+// Jerarquía tipográfica compartida.
+.page-title,
+.content-section h2,
+.content-card h3 {
+  color: vars.$color-ink;
+  font-family: vars.$font-heading;
+  line-height: 1.2;
+}
+
+.page-title {
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
+  font-weight: 700;
+}
+
+.content-section h2 {
+  font-size: clamp(1.65rem, 3.5vw, 2.25rem);
+  font-weight: 700;
+}
+
+.content-card h3 {
+  margin-bottom: 0.55rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.content-section p,
+.content-card p {
+  color: vars.$color-muted;
+  font-size: 1.08rem;
+}
