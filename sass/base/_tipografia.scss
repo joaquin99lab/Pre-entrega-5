@@ -12,6 +12,10 @@
 .page-title {
   font-size: clamp(2.25rem, 5vw, 3.25rem);
   font-weight: 700;
+
+  &.animate__animated {
+    --animate-duration: 650ms;
+  }
 }
 
 .content-section h2 {
