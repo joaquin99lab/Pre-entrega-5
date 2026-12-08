@@ -77,4 +77,4 @@ sito-crochet/
 
 https://joaquin99lab.github.io/Pre-entrega-5/
 
-El sitio se publica con GitHub Pages desde la rama principal y la carpeta raíz del repositorio.
+
