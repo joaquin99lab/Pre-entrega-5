@@ -1,5 +1,6 @@
 @use "../utilities/variables" as vars;
 @use "../utilities/mixins" as mixins;
+@use "../utilities/placeholders";
 
 .gallery-cta {
   display: inline-block;
@@ -9,7 +10,7 @@
   border-radius: 0.45rem;
   color: vars.$color-link;
   text-decoration: none;
-  @include mixins.interactive-transition;
+  @extend %interactive-transition;
 
   &:hover,
   &:focus {
