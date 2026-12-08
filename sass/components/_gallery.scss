@@ -2,7 +2,7 @@
 @use "../utilities/mixins" as mixins;
 
 .gallery-section {
-  gap: 1.25rem;
+  gap: vars.$section-gap;
 }
 
 .site-carousel {

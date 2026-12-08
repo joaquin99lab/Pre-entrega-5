@@ -14,8 +14,9 @@ Sitio web de Loop & Lina, un emprendimiento de tejidos de crochet hechos a mano.
 
 - HTML5, SCSS y CSS compilado.
 - Bootstrap 5.3.8 por CDN.
+- Animate.css 4.1.1 por CDN para la animación de entrada de los títulos.
 - CSS Grid y Flexbox para el diseño adaptable.
-- Sass para variables, mixins y parciales reutilizables.
+- Sass para variables, operadores, mixins parametrizados, `@extend` y parciales reutilizables.
 
 ## Estilos SCSS
 
@@ -26,7 +27,8 @@ sass/
 ├── main.scss
 ├── utilities/
 │   ├── _variables.scss
-│   └── _mixins.scss
+│   ├── _mixins.scss
+│   └── _placeholders.scss
 ├── base/
 │   ├── _tipografia.scss
 │   └── _base.scss
@@ -42,6 +44,8 @@ sass/
 ```
 
 Para compilar los cambios de SCSS, instalá las dependencias con `npm install` y ejecutá `npm run sass:build`. Durante la edición podés usar `npm run sass:watch` para recompilar automáticamente.
+
+El layout utiliza una base mobile-first, una grilla de productos de dos columnas desde 768 px y ajustes de escritorio desde 1024 px. Los títulos usan Animate.css y las tarjetas de productos conservan su giro nativo al pasar el cursor.
 
 ## Estructura
 
@@ -72,4 +76,5 @@ sito-crochet/
 ## Sitio publicado
 
 https://joaquin99lab.github.io/Pre-entrega-5/
+
 

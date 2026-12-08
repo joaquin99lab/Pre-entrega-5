@@ -1,5 +1,5 @@
 @use "../utilities/variables" as vars;
-@use "../utilities/mixins" as mixins;
+@use "../utilities/placeholders";
 
 .product-grid {
   display: grid;
@@ -11,7 +11,15 @@
   grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 
-  @media (min-width: 1024px) {
+}
+
+.product-pikachu { grid-area: pikachu; }
+.product-osito { grid-area: osito; }
+.product-floral { grid-area: floral; }
+.product-sonajero { grid-area: sonajero; }
+
+@media (min-width: 768px) {
+  .product-grid {
     grid-template-areas:
       "pikachu osito"
       "floral sonajero";
@@ -19,10 +27,11 @@
   }
 }
 
-.product-pikachu { grid-area: pikachu; }
-.product-osito { grid-area: osito; }
-.product-floral { grid-area: floral; }
-.product-sonajero { grid-area: sonajero; }
+@media (min-width: 1024px) {
+  .product-grid {
+    gap: 1.5rem;
+  }
+}
 
 .content-card {
   min-width: 0;
@@ -63,7 +72,7 @@
 }
 
 .gallery-card {
-  @include mixins.interactive-transition;
+  @extend %interactive-transition;
 
   &:hover,
   &:focus-within {
@@ -86,6 +95,18 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .gallery-card,
+  .gallery-cta {
+    transition: none;
+  }
+
+  .gallery-card:hover,
+  .gallery-card:focus-within,
+  .gallery-card:active,
+  .gallery-cta:active {
+    transform: none;
+  }
+
   .gallery-card:hover .product-card-image,
   .gallery-card:focus-within .product-card-image {
     animation: none;
