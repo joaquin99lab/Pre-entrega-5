@@ -15,7 +15,7 @@
   &:hover,
   &:focus {
     color: vars.$color-surface;
-    background: vars.$color-primary;
+    background: vars.$color-link;
     @include mixins.focus-ring;
   }
 

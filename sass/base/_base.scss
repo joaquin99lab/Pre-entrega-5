@@ -45,3 +45,22 @@
     }
   }
 }
+
+// Enlace para saltar la navegación con teclado.
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1100;
+  padding: 0.6rem 1rem;
+  transform: translateY(-200%);
+  background: vars.$color-surface;
+  border: 2px solid vars.$color-link;
+  border-radius: 0.4rem;
+
+  &:focus {
+    transform: translateY(0);
+    outline: 2px solid vars.$color-link;
+    outline-offset: 2px;
+  }
+}

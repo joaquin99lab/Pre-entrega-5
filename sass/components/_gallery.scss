@@ -32,7 +32,16 @@
   .carousel-control-next {
     @include mixins.interactive-transition;
 
-    &:hover { opacity: 0.72; }
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      background-color: vars.$color-link;
+      background-size: 55%;
+      border-radius: 50%;
+    }
+
+    &:hover { opacity: 0.85; }
     &:focus { @include mixins.focus-ring(-4px); }
     &:active { transform: scale(0.96); }
   }

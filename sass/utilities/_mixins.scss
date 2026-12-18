@@ -6,6 +6,6 @@
 
 // Indicador de foco visible para teclado.
 @mixin focus-ring($offset: 2px) {
-  outline: 2px solid var(--color-primary);
+  outline: 2px solid var(--color-link);
   outline-offset: $offset;
 }
